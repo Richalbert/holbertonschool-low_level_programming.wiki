@@ -23,7 +23,7 @@
 
 <code>
      gcc -c main.c -o main.o
-<code>
+</code>
 
 ### fourth phase : link object file and create executable code
 
