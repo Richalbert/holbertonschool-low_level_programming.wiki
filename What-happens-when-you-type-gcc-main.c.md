@@ -1,4 +1,4 @@
-![main.c](main.png)
+![main.c](https://github.com/Richalbert/holbertonschool-low_level_programming/blob/main/hello_world/img/main.png)
 
 Write a blog post that explains all the steps of compilation. Use command lines and examples to illustrate.
 
