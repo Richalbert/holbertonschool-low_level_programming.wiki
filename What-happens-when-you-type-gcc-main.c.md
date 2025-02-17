@@ -1,11 +1,37 @@
 ![main.c](https://github.com/Richalbert/holbertonschool-low_level_programming/blob/main/hello_world/img/hello-world.png)
 
-Write a blog post that explains all the steps of compilation. Use command lines and examples to illustrate.
+# The compilation can be cut into 4 parts: 
+1. a phase of preprocessing that complete the code with all include,
+2. a phase of generating of the assembly code,
+3. a phase of creating the machine code.
+4. a phase of linking that creating the executable code
 
-    Use gcc as the compiler
-    Have at least one picture, at the top of the blog post
-    Publish your blog post on Medium or LinkedIn
-    Share your blog post at least on LinkedIn
-    Please, remember that these blogs must be written in English to further your technical ability in a variety of settings
 
-When done, please add all urls below (blog post, LinkedIn post, etc.)
+### first phase : preprocessing
+
+<code>
+      gcc -E main.c 1> main.tmp
+</code>
+
+### second phase : generate assembly code
+
+<code>
+     gcc -S main.c -o main.asm
+</code>
+
+### third phase : create a machine code
+
+<code>
+     gcc -c main.c -o main.o
+<code>
+
+### fourth phase : link object file and create executable code
+
+<code>
+    gcc main.o -o a.out
+</code>
+
+
+
+
+
